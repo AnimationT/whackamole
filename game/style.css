@@ -1,0 +1,56 @@
+*{
+    font-family: 'Rubik', sans-serif;
+}
+
+#maindrop {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+#mole1, #mole2, #mole3, #mole4, #mole5, #mole6 {
+    width: 100px;
+    height: 100px;
+}
+
+#mole1{
+    position: absolute;
+    left: 30%;
+    top: 37%;
+}
+
+#mole2{
+    position: absolute;
+    left: 47%;
+    top: 37%;
+}
+
+#mole3{
+    position: absolute;
+    left: 65%;
+    top: 37%;
+}
+
+#mole4{
+    position: absolute;
+    left: 27%;
+    top: 50%;
+}
+
+#mole5{
+    position: absolute;
+    left: 47%;
+    top: 50%;
+}
+
+#mole6{
+    position: absolute;
+    left: 66%;
+    top: 50%;
+}
+
+#maindrop{
+    width: 766px;
+    height: 166px;
+}
